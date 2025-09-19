@@ -1,0 +1,98 @@
+<head>
+<title>The Orange Room</title>
+<link href="css/style.css" rel="stylesheet" type="text/css">
+<link rel="icon" type="image/x-icon" href="images/large.ico">
+</head>
+<body>
+<div class="container"> 
+  <header> <a href="index.html">
+    <h4 class="logo">The Orange Room</h4> 
+    </a>
+    <nav>
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a class="active" href="about.html">ABOUT OUR PRODUCT</a></li>
+        <li> <a href="download.html">DOWNLAOD</a></li>
+        <li> <a href="form.html">CONTACT US</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section class="about" id="about">
+    <h2 class="hidden">About</h2>
+	 <pre class="text_column">Super Easy to Use!
+
+My computer was running super slow, and I was worried 
+I had a virus. My mum got me this antivirus, and it was
+so easy to install! It found some malicious programs
+right away and cleaned it up. Now my computer is fast
+again! I really like how simple it is to use. Even I 
+could understand it! - Emily Carter </pre>
+	  
+    <pre class="text_column">Keeps Me Safe While Gaming!
+
+I love playing online games, but I was always a little
+scared of getting a virus. This antivirus is awesome!
+It runs in the background and doesn't slow down my game,
+but it still keeps me safe. I haven't had any problems
+since I started using it. It's like having a superhero 
+for my computer! - Alex Thompson </pre>
+	  
+<pre class="text_column">My Parents Love It!
+	  
+My parents are always worried about me clicking on the
+wrong things online. They got this antivirus for our
+whole family, and now they feel much better. It can send them 
+reports about what it finds, so they know I'm safe.Plus, it's
+free! Which is great for them. They like knowing that my
+computer and our family's computers are protected! - Sarah Miller</pre>
+	  
+  </section>
+  <div class="gallery">
+    <div class="thumbnail">
+<h4>RATING&nbsp;</h4>
+<h1 class="stats">5/5</h1>
+<p>One line description</p>
+    </div>
+    <div class="thumbnail">
+      <h4>RATING</h4>
+      <h1 class="stats">4.5/5</h1>
+<p>One line description</p>
+    </div>
+    <div class="thumbnail">
+      <h4>RATING</h4>
+      <h1 class="stats">5/5</h1>
+<p>One line description</p>
+    </div>
+  </div>
+  <section class="banner">
+    <h2 class="parallax">CUSTOMER SATISFACTION</h2>
+    <p class="parallax_description">We are sure you will love our product but if for anyreason you don't we offer a 30 day money back garuntee!</p>
+    <img src="images/30day.png" alt="" width="300" height="300" class="imagenew"/>
+  <footer>
+    <article class="footer_column">
+      <h3>THREAT DETECTION</h3>
+      <img src="images/threat.avif" alt="" width="400" height="200" class="cards"/>
+      <p>Our product has one of the best real time threat detection in the industry with a record breaking amout of detections and a very small amount of false positvies making our product one of the best in the market</p>
+    </article>
+    <article class="footer_column">
+      <h3>SECURITY NETWORK</h3>
+      <img src="images/securenetwork.png" alt="" width="400" height="200" class="cards"/>
+      <p>Our secure network works simultaneously with our threat detection. When a threat is detected with our behavioural detection that hasn't been detected before it is uploaded to The Orange Room Network and within seconds all Orange Room users will be protected from the new threat and it will be deleted before it can even be ran in future</p>
+    </article>
+  </footer>
+  <section class="footer_banner" id="contact">
+    <h2 class="hidden">Footer Banner Section </h2>
+    <p class="hero_header">FOR THE LATEST NEWS &amp; UPDATES SUBSCRIBE TO OUR NEWS LETTER!</p>
+    
+    <!-- <form method="post" action="send-email.php"></form>
+    <lable for="email">email</lable>
+    <input type="email" name="email" id="email" required> -->
+
+    <a href="form.html">
+      <div class="button">Subscribe Now!</div>
+    </a>
+  </section>
+  <div class="copyright">&copy;2025 - <strong>THE ORANGE ROOM</strong></div>
+</div>
+</body>
+</html>
